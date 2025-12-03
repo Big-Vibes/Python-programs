@@ -1,0 +1,4 @@
+Yesterday, I went to the <place> with my <adjective> <noun>.  
+We decided to <verb> near the <object>, but suddenly a <animal> appeared!  
+It <verb_past_tense> so loudly that we <emotion> all the way home.  
+What a <adjective2> day!
